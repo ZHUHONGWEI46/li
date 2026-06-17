@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>李东阳频道 | LI DONGYANG CHANNEL</title>
+  <meta name="description" content="李东阳的抽象故障频道，一个公开可分享的搞怪个人主页。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise-layer" aria-hidden="true"></div>
+  <div class="scanline-layer" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="回到李东阳频道首页">
+      <span class="brand-dot"></span>
+      LDY-TV
+    </a>
+    <nav class="quick-nav" aria-label="页面导航">
+      <a href="#profile">档案</a>
+      <a href="#schedule">节目单</a>
+      <a href="#photos">照片墙</a>
+      <a href="#achievements">成就</a>
+      <a href="#contact">入口</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy" data-reveal>
+        <div class="signal-row">
+          <span class="on-air">ON AIR</span>
+          <span class="frequency">CH-0617 / SIGNAL 99%</span>
+        </div>
+        <p class="eyebrow">Internet signal has detected a human named</p>
+        <h1 id="hero-title" class="glitch-title" data-text="LI DONGYANG CHANNEL">LI DONGYANG CHANNEL</h1>
+        <p class="hero-chinese">李东阳频道正在公开运行</p>
+        <p class="hero-desc">一个严肃播报、随机抽象、持续闪烁的个人频道。请保持围观距离，信号偶尔会把帅气压缩成像素。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#photos">接收照片信号</a>
+          <button class="button ghost" type="button" id="broadcastButton">插播一条频道消息</button>
+        </div>
+      </div>
+
+      <div class="hero-stage" aria-label="李东阳频道主视觉">
+        <figure class="hero-photo hero-photo-a">
+          <img src="素材/b77221352e94b5b67a5b3505122797bc.jpg" alt="李东阳频道素材 01">
+        </figure>
+        <figure class="hero-photo hero-photo-b">
+          <img src="素材/1374963072d82aec1f9ef237189dce8c.jpg" alt="李东阳频道素材 02">
+        </figure>
+        <figure class="hero-photo hero-photo-c">
+          <img src="素材/1426126aa57a0f2cc55019cd83e5b12a.jpg" alt="李东阳频道素材 03">
+        </figure>
+        <div class="hero-meter" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+
+      <div class="ticker" aria-label="频道跑马灯">
+        <div class="ticker-track">
+          <span>突发：李东阳频道进入公开测试阶段</span>
+          <span>提示：请勿在信号过强时直视标题</span>
+          <span>今日状态：稳定抽象，偶尔高清</span>
+          <span>系统播报：帅气数据正在缓慢上传</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="profile" class="section profile-section" data-reveal>
+      <div class="section-kicker">CHANNEL PROFILE</div>
+      <div class="section-heading">
+        <h2>频道档案</h2>
+        <p>以下数据来自公开信号观测，不构成任何严肃结论。</p>
+      </div>
+      <div class="profile-grid">
+        <article class="stat-card">
+          <span class="stat-label">信号强度</span>
+          <strong>99%</strong>
+          <div class="meter"><span style="width: 99%"></span></div>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">抽象指数</span>
+          <strong>∞</strong>
+          <div class="meter"><span style="width: 88%"></span></div>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">今日人格</span>
+          <strong>高清但离谱</strong>
+          <div class="meter"><span style="width: 76%"></span></div>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">频道状态</span>
+          <strong id="signalStatus">正在校准</strong>
+          <div class="meter"><span style="width: 64%"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="schedule" class="section schedule-section" data-reveal>
+      <div class="section-kicker">TODAY'S PROGRAM</div>
+      <div class="section-heading">
+        <h2>今日节目单</h2>
+        <p>每天不定时播出，节目真实性约等于电视雪花。</p>
+      </div>
+      <div class="schedule-list">
+        <article class="schedule-item">
+          <time>07:30</time>
+          <div>
+            <h3>早间信号校准</h3>
+            <p>检测李东阳是否已经成功启动，并尝试把表情调到可公开展示模式。</p>
+          </div>
+        </article>
+        <article class="schedule-item">
+          <time>12:00</time>
+          <div>
+            <h3>随机帅气插播</h3>
+            <p>没有前因后果，只有突然出现的一张照片和三秒钟的频道掌声。</p>
+          </div>
+        </article>
+        <article class="schedule-item">
+          <time>18:40</time>
+          <div>
+            <h3>人类样本观察报告</h3>
+            <p>从不同角度确认：该频道主角具备稳定上镜能力和不稳定抽象能力。</p>
+          </div>
+        </article>
+        <article class="schedule-item">
+          <time>20:30</time>
+          <div>
+            <h3>李东阳深夜频道</h3>
+            <p>信号变暗，标题变亮，所有照片开始以奇妙的节奏漂移。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="photos" class="section photos-section" data-reveal>
+      <div class="section-kicker">SIGNAL PHOTO WALL</div>
+      <div class="section-heading">
+        <h2>信号照片墙</h2>
+        <p>十张公开频道素材全部上线。悬停任意卡片，尝试恢复现场信号。</p>
+      </div>
+      <div class="film-strip" aria-hidden="true">
+        <span>LDY</span>
+        <span>REC</span>
+        <span>NO SIGNAL</span>
+        <span>LIVE</span>
+        <span>TRACKING</span>
+        <span>LDY</span>
+      </div>
+      <div class="photo-marquee" aria-label="自动滚动照片广播带">
+        <div class="photo-marquee-track">
+          <img src="素材/b77221352e94b5b67a5b3505122797bc.jpg" alt="李东阳频道滚动素材 01">
+          <img src="素材/1374963072d82aec1f9ef237189dce8c.jpg" alt="李东阳频道滚动素材 02">
+          <img src="素材/1426126aa57a0f2cc55019cd83e5b12a.jpg" alt="李东阳频道滚动素材 03">
+          <img src="素材/ded415be122a9a788d931cc3eeca6e8f.jpg" alt="李东阳频道滚动素材 04">
+          <img src="素材/af9bee3e08759a6764e79e2c0580a0c3.jpg" alt="李东阳频道滚动素材 05">
+          <img src="素材/86b3a0b8d742bf4785183ec2a861f076.jpg" alt="李东阳频道滚动素材 06">
+          <img src="素材/1227c07f5e5cb374c624d4d45562f03c.jpg" alt="李东阳频道滚动素材 07">
+          <img src="素材/08a40a8821d485ff6d0a9f8ea7cb499c.jpg" alt="李东阳频道滚动素材 08">
+          <img src="素材/929ff18dbaf362a4ca207e827f6939d8.jpg" alt="李东阳频道滚动素材 09">
+          <img src="素材/3a8a61f40a639b5d5dc7efada8a5e26a.jpg" alt="李东阳频道滚动素材 10">
+          <img src="素材/b77221352e94b5b67a5b3505122797bc.jpg" alt="李东阳频道滚动素材 01 副本">
+          <img src="素材/1374963072d82aec1f9ef237189dce8c.jpg" alt="李东阳频道滚动素材 02 副本">
+          <img src="素材/1426126aa57a0f2cc55019cd83e5b12a.jpg" alt="李东阳频道滚动素材 03 副本">
+          <img src="素材/ded415be122a9a788d931cc3eeca6e8f.jpg" alt="李东阳频道滚动素材 04 副本">
+          <img src="素材/af9bee3e08759a6764e79e2c0580a0c3.jpg" alt="李东阳频道滚动素材 05 副本">
+          <img src="素材/86b3a0b8d742bf4785183ec2a861f076.jpg" alt="李东阳频道滚动素材 06 副本">
+          <img src="素材/1227c07f5e5cb374c624d4d45562f03c.jpg" alt="李东阳频道滚动素材 07 副本">
+          <img src="素材/08a40a8821d485ff6d0a9f8ea7cb499c.jpg" alt="李东阳频道滚动素材 08 副本">
+          <img src="素材/929ff18dbaf362a4ca207e827f6939d8.jpg" alt="李东阳频道滚动素材 09 副本">
+          <img src="素材/3a8a61f40a639b5d5dc7efada8a5e26a.jpg" alt="李东阳频道滚动素材 10 副本">
+        </div>
+      </div>
+      <div class="photo-grid">
+        <figure class="photo-card" data-label="信号恢复中">
+          <img src="素材/b77221352e94b5b67a5b3505122797bc.jpg" alt="李东阳频道素材 01">
+        </figure>
+        <figure class="photo-card" data-label="人类样本已识别">
+          <img src="素材/1374963072d82aec1f9ef237189dce8c.jpg" alt="李东阳频道素材 02">
+        </figure>
+        <figure class="photo-card" data-label="今日状态未知">
+          <img src="素材/1426126aa57a0f2cc55019cd83e5b12a.jpg" alt="李东阳频道素材 03">
+        </figure>
+        <figure class="photo-card" data-label="画面轻微过载">
+          <img src="素材/ded415be122a9a788d931cc3eeca6e8f.jpg" alt="李东阳频道素材 04">
+        </figure>
+        <figure class="photo-card" data-label="正在上传帅气">
+          <img src="素材/af9bee3e08759a6764e79e2c0580a0c3.jpg" alt="李东阳频道素材 05">
+        </figure>
+        <figure class="photo-card" data-label="频道自动聚焦">
+          <img src="素材/86b3a0b8d742bf4785183ec2a861f076.jpg" alt="李东阳频道素材 06">
+        </figure>
+        <figure class="photo-card" data-label="镜头识别成功">
+          <img src="素材/1227c07f5e5cb374c624d4d45562f03c.jpg" alt="李东阳频道素材 07">
+        </figure>
+        <figure class="photo-card" data-label="抽象波形稳定">
+          <img src="素材/08a40a8821d485ff6d0a9f8ea7cb499c.jpg" alt="李东阳频道素材 08">
+        </figure>
+        <figure class="photo-card" data-label="画面正在认真离谱">
+          <img src="素材/929ff18dbaf362a4ca207e827f6939d8.jpg" alt="李东阳频道素材 09">
+        </figure>
+        <figure class="photo-card" data-label="本频道保留解释权">
+          <img src="素材/3a8a61f40a639b5d5dc7efada8a5e26a.jpg" alt="李东阳频道素材 10">
+        </figure>
+      </div>
+    </section>
+
+    <section id="achievements" class="section achievements-section" data-reveal>
+      <div class="section-kicker">UNLOCKED BADGES</div>
+      <div class="section-heading">
+        <h2>抽象成就</h2>
+        <p>频道系统自动颁发，含金量由屏幕亮度决定。</p>
+      </div>
+      <div class="badge-grid">
+        <article class="badge-card">
+          <span>01</span>
+          <h3>连续制造话题</h3>
+          <p>一出场就让系统弹出“请解释一下”的提示。</p>
+        </article>
+        <article class="badge-card">
+          <span>02</span>
+          <h3>抽象能量稳定输出</h3>
+          <p>在普通场景里生成不普通的频道波形。</p>
+        </article>
+        <article class="badge-card">
+          <span>03</span>
+          <h3>镜头识别成功率</h3>
+          <p>大多数时候能被相机捕获，少数时候被动效捕获。</p>
+        </article>
+        <article class="badge-card">
+          <span>04</span>
+          <h3>频道观测等级</h3>
+          <p>建议使用全屏观看，效果接近正在加载的传奇人物。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section" data-reveal>
+      <div class="section-kicker">PUBLIC PORTALS</div>
+      <div class="section-heading">
+        <h2>社交入口</h2>
+        <p>这里先放可替换入口，正式发布前把链接换成真实地址即可。</p>
+      </div>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram 占位链接">Instagram</a>
+        <a href="#" aria-label="Bilibili 占位链接">Bilibili</a>
+        <a href="#" aria-label="Contact 占位链接">Contact</a>
+      </div>
+    </section>
+
+    <section id="console" class="section console-section" data-reveal>
+      <div class="console-panel">
+        <div>
+          <div class="section-kicker">EASTER EGG CONSOLE</div>
+          <h2>彩蛋控制台</h2>
+          <p>如果频道过于正常，可以手动校准一次李东阳信号。</p>
+        </div>
+        <button class="button primary" type="button" id="calibrateButton">校准李东阳信号</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="broadcast-toast" id="broadcastToast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
